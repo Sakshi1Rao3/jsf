@@ -12,6 +12,7 @@
         String age= request.getParameter("age");
         String dept= request.getParameter("department");
         String email= request.getParameter("email");
+        %>
         <%
         int age = Integer.parseInt(ageStr);
         Calendar calendar= Calendar.getInstance();
