@@ -28,15 +28,15 @@
             </tr>
             <tr>
                 <td> Age </td>
-                <td><%= age</td>
+                <td><%= age></td>
             </tr>
             <tr>
                 <td> name and dept</td>
-                <td><%= nameandept</td>
+                <td><%= nameandept></td>
             </tr>
             <tr>
                 <td> formatted email</td>
-                <td><%= formattedemail</td>
+                <td><%= formattedemail></td>
             </tr>
         </table>
     </body>
