@@ -4,7 +4,7 @@
         <title>Employee form</title>
     </head>
     <body>
-        <form action="employeeResul2a.jsp" method="POST">
+        <form action="employeeResult2a.jsp" method="POST">
         <table>
             <tr>
                 <td>Employee ID</td>
