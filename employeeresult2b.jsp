@@ -40,7 +40,7 @@ try {
         ageError = "Age must be between 18 and 65.";
         isValid = false;
     }
-} catch (NumberFormatException e) {
+} catch (Exception e) {
     ageError = "Age must be a valid numeric value.";
     isValid = false;
 }
@@ -56,7 +56,7 @@ if (department == null || department.trim().isEmpty()) {
 
 // Validate Email
 if (email == null || !email.matches("^[\\w.-]+@[\\w.-]+\\.[a-zA-Z]{2,}$")) {
-    emailError = "Email must be in a valid format (e.g., name@example.com).";
+    emailError = "Email must be in a valid format.";
     isValid = false;
 }
 
@@ -76,26 +76,13 @@ if (isValid) {
 
 <%
 } else {
+    out.println("<h3>Validation Errors</h3>");
+    out.println(employeeIdError + "<br>");
+    out.println(nameError + "<br>");
+    out.println(ageError + "<br>");
+    out.println(departmentError + "<br>");
+    out.println(emailError + "<br>");
 %>
-
-<h3>Validation Errors</h3>
-<ul>
-    <% if (!employeeIdError.isEmpty()) { %>
-        <li><b>Employee ID:</b> <%= employeeIdError %></li>
-    <% } %>
-    <% if (!nameError.isEmpty()) { %>
-        <li><b>Name:</b> <%= nameError %></li>
-    <% } %>
-    <% if (!ageError.isEmpty()) { %>
-        <li><b>Age:</b> <%= ageError %></li>
-    <% } %>
-    <% if (!departmentError.isEmpty()) { %>
-        <li><b>Department:</b> <%= departmentError %></li>
-    <% } %>
-    <% if (!emailError.isEmpty()) { %>
-        <li><b>Email:</b> <%= emailError %></li>
-    <% } %>
-</ul>
 
 <a href="employeeForm.jsp">Go back to the form</a>
 
