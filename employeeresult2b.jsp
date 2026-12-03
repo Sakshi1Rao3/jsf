@@ -40,7 +40,7 @@ try {
         ageError = "Age must be between 18 and 65.";
         isValid = false;
     }
-} catch (Exception e) {
+} catch (NumberFormatException e) {
     ageError = "Age must be a valid numeric value.";
     isValid = false;
 }
