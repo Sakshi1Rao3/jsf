@@ -27,7 +27,7 @@ public class SessionServlet extends HttpServlet {
         HttpSession s = request.getSession(false);
 
         if (s != null && s.getAttribute("username") != null) {
-            out.println("<h2>Welcome, " + s.getAttribute("username") + "!</h2>");
+            out.println("<h2>Welcome, " );
             out.println("<a href='" + url + "?action=logout'>Logout</a>");
             out.println("<h3>Session Information:</h3>");
             out.println("Session ID: " + s.getId() + "<br>");
